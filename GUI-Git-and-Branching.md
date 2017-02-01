@@ -1,0 +1,3 @@
+For people who are not comfortable with git [Sourcetree](https://www.sourcetreeapp.com/) and [GitKraken](https://www.gitkraken.com/) are good choices.
+
+For branching, we will use a 2 branch strategy, a master branch and a dev branch. All development will be done on the dev branch where the master branch will have our "bugless" code. We will do tagging for major milestones in development. This will allow us to be able to go back to specific points of interest if need be.
