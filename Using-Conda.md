@@ -1,3 +1,5 @@
+https://conda.io/miniconda.html
+
 By default, `conda` will be usable from CMD on Windows and Terminal on Unix-like OSs. There are tutorials on how to set it up using powershell on the internet if you prefer that.
 
 1. If you don't have an environment setup, run `conda create --name env_name package_name`. Note that you must at specify at least one package name.
